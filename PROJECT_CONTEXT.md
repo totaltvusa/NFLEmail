@@ -9,7 +9,7 @@
 ## 1. Project Overview & Scope
 
 This repository manages two key operational systems for **Total TV USA** and **TvTotal24**:
-1. **Email Marketing Campaigns**: HTML email templates for sports seasons, promotional blasts, and value comparisons (`black_friday_email.html`, `tvtotal24_comparison_email.html`, `totaltv_comparison_email.html`, `october_sports_email.html`, `mlb_playoffs_email.html`, `nfl_urgent_light_email.html`, `nfl_kickoff_email.html`).
+1. **Email Marketing Campaigns**: HTML email templates for sports seasons, promotional blasts, and value comparisons (`holiday_promo_email.html`, `black_friday_email.html`, `tvtotal24_comparison_email.html`, `totaltv_comparison_email.html`, `october_sports_email.html`, `mlb_playoffs_email.html`, `nfl_urgent_light_email.html`, `nfl_kickoff_email.html`).
 2. **Automated Expiration & Renewal Pipelines (n8n)**: Workflows running on self-hosted n8n (`https://n8n.ac4.club/`) that monitor subscription expiration dates in Google Sheets, route customers based on payment methods, dispatch notifications via Gmail, Telnyx SMS, and WhatsApp Cloud API, generate NowPayments crypto discount links, and mark statuses back in the spreadsheet.
 
 ---
@@ -284,6 +284,15 @@ All active workflows are backed up as JSON in the `n8n_backups/` directory:
   - Removed "instant activation" mentions and removed the separate accepted payment methods card for a cleaner presentation.
   - Multi-channel 24h free trial links (WhatsApp, Facebook Messenger `https://m.me/TotalTv2025`, Web).
   - Strictly excluded customer support mentions across all sections.
+
+### 2026-12-17
+- **Christmas & New Year "Free Months" Zelle Campaign (`holiday_promo_email.html`)**:
+  - Created responsive English HTML email template for TotalTV USA Christmas & New Year holiday promotion (valid through January 1, 2027).
+  - Generated and integrated festive 16:9 hero banner `holiday_promo_banner.jpg` (friends and family watching live American football on a 4K Smart TV in a modern living room decorated for Christmas & New Year, with a "HOLIDAY SPECIAL" badge).
+  - Featured Holiday Free Months Deals: Buy 3 Months $\rightarrow$ Get 1 Month FREE (4 months total); Buy 12 Months $\rightarrow$ Get 3 Months FREE (15 months total).
+  - Exclusive payment method: **Zelle**, including a brief explanation that Zelle is built directly into the customer's existing mobile banking app.
+  - Multi-channel links (WhatsApp `https://wa.me/13059861096...`, Facebook Messenger `https://m.me/TotalTv2025`, and Website `http://totaltvusa.com/`).
+  - Strictly excluded customer support and instant activation claims.
 
 
 
